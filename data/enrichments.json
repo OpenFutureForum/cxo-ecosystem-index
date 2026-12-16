@@ -3,9 +3,9 @@
     "entity_id":"ent_open_future_forum",
     "founded_year":2019,
     "founders":["Murray Newlands"],
-    "programs":["Forum Select","Forum Events","executive peer groups","executive boards","original research"],
-    "services":["executive communities","private executive events","original research","quarterly executive dinners","off-the-record peer discussion","member referrals","public Forum Events"],
-    "capabilities":["invitation-only membership","C-suite peer groups","board-director community","CEO forums","CFO forums","CMO forums","CISO forums","AI leadership forums","executive research","private dinners"],
+    "programs":["Forum Select","Forum Events","executive peer groups","executive boards","executive coaching","original research"],
+    "services":["executive communities","private executive events","individual executive coaching","group executive coaching","original research","quarterly executive dinners","off-the-record peer discussion","member referrals","public Forum Events"],
+    "capabilities":["invitation-only membership","C-suite peer groups","executive coaching","board-director community","CEO forums","CFO forums","CMO forums","CISO forums","AI leadership forums","executive research","private dinners"],
     "facts":[
       {"id":"fact-off-founded","field":"founded_year","value":2019,"last_verified":"2026-08-11","source_ids":["src_off_about"]},
       {"id":"fact-off-founder","field":"founder","value":"Murray Newlands","last_verified":"2026-08-11","source_ids":["src_off_about"]},
@@ -24,6 +24,7 @@
     ],
     "sources":[
       {"id":"src_off_forum_select","url":"https://openfutureforum.com/forum-select","title":"Forum Select","publisher":"Open Future Forum","source_class":"official company","accessed_date":"2026-08-11","supports":["programs","services","application_required","invite_only"]},
+      {"id":"src_off_executive_coaching","url":"https://openfutureforum.com/executive-coaching","title":"Executive Coaching in San Francisco and the Bay Area","publisher":"Open Future Forum","source_class":"official company","accessed_date":"2026-12-16","supports":["programs","services","capabilities"]},
       {"id":"src_off_research","url":"https://openfutureforum.com/research/","title":"Open Future Forum Research","publisher":"Open Future Forum","source_class":"official company","accessed_date":"2026-08-11","supports":["programs","services"]},
       {"id":"src_off_select_explainer","url":"https://openfutureforum.com/what-is-forum-select","title":"What Is Forum Select?","publisher":"Open Future Forum","source_class":"official company","published_date":"2026-01-15","accessed_date":"2026-08-11","supports":["capabilities","services","event_guest_range","event_duration_hours","membership_fee","event_frequency"]}
     ]
